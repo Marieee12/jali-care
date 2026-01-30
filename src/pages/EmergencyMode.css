@@ -1,0 +1,541 @@
+/* Emergency Mode */
+.emergency-mode {
+  animation: fadeIn 0.4s ease;
+}
+
+.emergency-header {
+  margin-bottom: 3rem;
+}
+
+.emergency-banner {
+  background: linear-gradient(135deg, var(--emergency) 0%, #FF8787 100%);
+  color: white;
+  padding: 3rem 2.5rem;
+  border-radius: var(--radius-xl);
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(255, 107, 107, 0.25);
+  border: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.emergency-banner::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0) 100%);
+}
+
+.emergency-icon-large {
+  font-size: 4.5rem;
+  display: block;
+  margin-bottom: 1rem;
+  animation: pulse 2s infinite ease-in-out;
+  position: relative;
+  z-index: 1;
+}
+
+.emergency-banner h1 {
+  font-size: 2.75rem;
+  margin-bottom: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  position: relative;
+  z-index: 1;
+}
+
+.emergency-banner p {
+  font-size: 1.15rem;
+  opacity: 0.95;
+  font-weight: 500;
+  position: relative;
+  z-index: 1;
+}
+
+.emergency-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Emergency Cards */
+.emergency-card {
+  background-color: var(--bg-card);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  margin-bottom: 1.75rem;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border-light);
+  transition: all 0.3s ease;
+}
+
+.emergency-card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-2px);
+}
+
+.emergency-card.priority-critical {
+  border-left: 5px solid var(--danger);
+  background: linear-gradient(135deg, rgba(255, 107, 107, 0.03) 0%, rgba(255, 107, 107, 0.05) 100%);
+}
+
+.emergency-card.priority-high {
+  border-left: 5px solid var(--accent);
+  background: linear-gradient(135deg, rgba(255, 184, 77, 0.03) 0%, rgba(255, 184, 77, 0.05) 100%);
+}
+
+.emergency-card.priority-medium {
+  border-left: 5px solid var(--primary);
+  background: linear-gradient(135deg, rgba(91, 127, 255, 0.03) 0%, rgba(91, 127, 255, 0.05) 100%);
+}
+
+.emergency-card h2 {
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+  font-size: 1.4rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-weight: 700;
+}
+
+.info-grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.info-item {
+  background-color: var(--bg-light);
+  padding: 1.25rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-light);
+  transition: all 0.3s ease;
+}
+
+.info-item:hover {
+  background-color: var(--bg-card);
+  box-shadow: var(--shadow-sm);
+}
+
+.info-item label {
+  display: block;
+  color: var(--text-light);
+  font-size: 0.875rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.info-value {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+/* Blood Type Display */
+.blood-type-display {
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: var(--danger);
+  text-align: center;
+  padding: 2.5rem;
+  background: linear-gradient(135deg, rgba(255, 107, 107, 0.08) 0%, rgba(255, 107, 107, 0.12) 100%);
+  border-radius: var(--radius-lg);
+  margin: 1rem 0;
+  border: 2px solid rgba(255, 107, 107, 0.2);
+  box-shadow: var(--shadow);
+}
+
+/* Lists */
+.diseases-list,
+.treatment-list,
+.allergies-list {
+  list-style: none;
+  margin: 1rem 0;
+}
+
+.diseases-list li,
+.treatment-list li {
+  padding: 1rem 1.25rem;
+  background-color: var(--bg-light);
+  margin-bottom: 0.75rem;
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--primary);
+  font-weight: 600;
+  color: var(--text-primary);
+  transition: all 0.3s ease;
+  border: 1px solid var(--border-light);
+}
+
+.diseases-list li:hover,
+.treatment-list li:hover {
+  background-color: var(--bg-card);
+  box-shadow: var(--shadow-sm);
+  transform: translateX(4px);
+}
+
+.allergies-list li {
+  padding: 1rem 1.25rem;
+  margin-bottom: 0.75rem;
+  border-radius: var(--radius-sm);
+  border-left: 4px solid var(--danger);
+  background: linear-gradient(135deg, rgba(255, 107, 107, 0.08) 0%, rgba(255, 107, 107, 0.12) 100%);
+  color: var(--danger);
+  font-weight: 700;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(255, 107, 107, 0.2);
+}
+
+.disease-details {
+  background: linear-gradient(135deg, rgba(91, 127, 255, 0.05) 0%, rgba(91, 127, 255, 0.08) 100%);
+  padding: 1.25rem;
+  border-radius: var(--radius-sm);
+  margin-top: 1rem;
+  border-left: 3px solid var(--primary);
+  border: 1px solid rgba(91, 127, 255, 0.15);
+}
+
+.disease-details h3 {
+  color: var(--primary);
+  margin-bottom: 0.75rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.disease-details p {
+  margin-bottom: 0.375rem;
+  color: var(--text-primary);
+  font-size: 0.975rem;
+}
+
+/* Alert Card */
+.alert-card {
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.08) 0%, rgba(239, 68, 68, 0.12) 100%);
+  border-left: 5px solid var(--danger);
+}
+
+.alert-description {
+  color: var(--text-secondary);
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.btn-alert {
+  width: 100%;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, var(--danger) 0%, #dc2626 100%);
+  color: white;
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: 1.125rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.btn-alert:hover:not(:disabled) {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 12px 32px rgba(239, 68, 68, 0.4);
+}
+
+.btn-alert:active:not(:disabled) {
+  transform: translateY(-1px) scale(1.01);
+}
+
+.btn-alert:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-alert.alert-sent {
+  background: linear-gradient(135deg, var(--success) 0%, #059669 100%);
+  animation: pulse 1.5s ease-in-out;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+.spinner {
+  width: 20px;
+  height: 20px;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.alert-warning {
+  margin-top: 1rem;
+  padding: 0.875rem;
+  background: linear-gradient(135deg, rgba(255, 184, 77, 0.1) 0%, rgba(255, 184, 77, 0.15) 100%);
+  border-radius: var(--radius-sm);
+  color: #92400e;
+  font-size: 0.925rem;
+  font-weight: 600;
+  text-align: center;
+  border: 1px solid rgba(255, 184, 77, 0.3);
+}
+
+.alert-success {
+  margin-top: 1rem;
+  padding: 0.875rem;
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, rgba(16, 185, 129, 0.15) 100%);
+  border-radius: var(--radius-sm);
+  color: #065f46;
+  font-size: 0.925rem;
+  font-weight: 600;
+  text-align: center;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  animation: slideDown 0.5s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Contacts */
+.contact-item {
+  background-color: var(--bg-light);
+  padding: 1.5rem;
+  margin-bottom: 1.25rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-light);
+  transition: all 0.3s ease;
+}
+
+.contact-item:hover {
+  background-color: var(--bg-card);
+  box-shadow: var(--shadow-sm);
+}
+
+.contact-name {
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.75rem;
+  font-size: 1.05rem;
+}
+
+.contact-phone {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  font-weight: 700;
+  margin-top: 0.75rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: var(--shadow-sm);
+}
+
+.contact-phone:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.contact-address {
+  color: var(--text-secondary);
+  font-size: 0.925rem;
+  margin-top: 0.75rem;
+  line-height: 1.6;
+}
+
+/* QR Code */
+.qr-card {
+  text-align: center;
+}
+
+.qr-code-container {
+  margin-top: 2rem;
+  padding: 2rem;
+  background-color: var(--bg-light);
+  border-radius: var(--radius-lg);
+  display: inline-block;
+  border: 1px solid var(--border-light);
+}
+
+.qr-url {
+  margin-top: 1.25rem;
+  color: var(--text-light);
+  font-size: 0.85rem;
+  word-break: break-all;
+  font-family: 'Monaco', 'Courier New', monospace;
+}
+
+/* Note */
+.emergency-note {
+  background: linear-gradient(135deg, rgba(255, 184, 77, 0.08) 0%, rgba(255, 184, 77, 0.12) 100%);
+  border-left: 4px solid var(--accent);
+  padding: 1.5rem;
+  border-radius: var(--radius-sm);
+  margin-top: 2.5rem;
+  border: 1px solid rgba(255, 184, 77, 0.2);
+}
+
+.emergency-note p {
+  color: var(--text-primary);
+  font-weight: 600;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .emergency-mode {
+    padding-bottom: 5rem;
+  }
+  
+  .emergency-header {
+    margin-bottom: 2rem;
+  }
+  
+  .emergency-banner {
+    padding: 2.5rem 1.75rem;
+  }
+  
+  .emergency-banner h1 {
+    font-size: 2.25rem;
+  }
+  
+  .emergency-banner p {
+    font-size: 1rem;
+  }
+
+  .emergency-icon-large {
+    font-size: 3.5rem;
+  }
+
+  .blood-type-display {
+    font-size: 3rem;
+    padding: 2rem;
+  }
+  
+  .emergency-card {
+    padding: 1.5rem;
+    margin-bottom: 1.25rem;
+  }
+  
+  .emergency-card h2 {
+    font-size: 1.25rem;
+    margin-bottom: 1.25rem;
+  }
+  
+  .info-item {
+    padding: 1rem;
+  }
+  
+  .info-value {
+    font-size: 1rem;
+  }
+  
+  .contacts-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .contact-card {
+    padding: 1.25rem;
+  }
+  
+  .btn-emergency-call,
+  .btn-emergency-sms {
+    min-height: 48px;
+    padding: 1rem 1.5rem;
+    font-size: 1rem;
+  }
+  
+  .qr-container {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .emergency-banner {
+    padding: 2rem 1.25rem;
+  }
+  
+  .emergency-banner h1 {
+    font-size: 1.875rem;
+  }
+  
+  .emergency-banner p {
+    font-size: 0.95rem;
+  }
+  
+  .emergency-icon-large {
+    font-size: 3rem;
+  }
+  
+  .blood-type-display {
+    font-size: 2.5rem;
+    padding: 1.75rem;
+  }
+  
+  .emergency-card {
+    padding: 1.25rem;
+  }
+  
+  .emergency-card h2 {
+    font-size: 1.125rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  
+  .info-item {
+    padding: 0.875rem;
+  }
+  
+  .info-item label {
+    font-size: 0.8rem;
+  }
+  
+  .info-value {
+    font-size: 0.95rem;
+  }
+  
+  .contact-card {
+    padding: 1rem;
+  }
+  
+  .btn-emergency-call,
+  .btn-emergency-sms {
+    min-height: 50px;
+    padding: 1.125rem 1.75rem;
+    font-size: 1.05rem;
+  }
+  
+  .qr-container {
+    padding: 1.25rem;
+  }
+  
+  .qr-url {
+    font-size: 0.75rem;
+  }
+  
+  .emergency-note {
+    padding: 1.25rem;
+    margin-top: 2rem;
+  }
+}

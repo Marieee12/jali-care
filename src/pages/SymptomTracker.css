@@ -1,0 +1,242 @@
+/* Symptom Tracker */
+.symptom-tracker {
+  animation: slideIn 0.3s ease;
+  padding-bottom: 6rem;
+}
+
+.symptom-tracker h1 {
+  font-size: 2rem;
+  color: var(--text-primary);
+  margin-bottom: 2rem;
+  text-align: center;
+  font-weight: 800;
+}
+
+.add-symptom-btn {
+  display: block;
+  margin: 0 auto 2rem;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+  box-shadow: var(--shadow);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.add-symptom-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Symptom Form */
+.symptom-form {
+  background-color: var(--bg-card);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border-light);
+  transition: all 0.3s ease;
+}
+
+.symptom-form:hover {
+  box-shadow: var(--shadow-lg);
+}
+
+.symptom-form h2 {
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+  text-align: center;
+  font-weight: 800;
+}
+
+.symptom-input-group {
+  margin-bottom: 2rem;
+}
+
+.symptom-input-group label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--text-primary);
+}
+
+.intensity-label {
+  font-size: 0.9rem;
+  padding: 0.375rem 1rem;
+  border-radius: 2rem;
+  font-weight: 700;
+  box-shadow: var(--shadow-sm);
+}
+
+.intensity-label.none {
+  background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+  color: var(--text-secondary);
+}
+
+.intensity-label.mild {
+  background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+  color: #1e40af;
+}
+
+.intensity-label.moderate {
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+  color: #92400e;
+}
+
+.intensity-label.severe {
+  background: linear-gradient(135deg, #fee2e2 0%, #fecaca 100%);
+  color: #991b1b;
+}
+
+.symptom-slider {
+  width: 100%;
+  height: 10px;
+  border-radius: 10px;
+  background: linear-gradient(to right, #10b981 0%, #f59e0b 50%, #ef4444 100%);
+  outline: none;
+  -webkit-appearance: none;
+  appearance: none;
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.symptom-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: white;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+  border: 3px solid var(--primary);
+}
+
+.symptom-slider::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: white;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+  border: 3px solid var(--primary);
+}
+
+/* Chart */
+.chart-container {
+  background-color: var(--card-bg);
+  border-radius: 1rem;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow);
+}
+
+.chart-container h2 {
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+/* Symptom History */
+.symptom-history h2 {
+  font-size: 1.5rem;
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+}
+
+.symptom-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.symptom-card {
+  background-color: var(--card-bg);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+}
+
+.symptom-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--border);
+}
+
+.symptom-date {
+  font-weight: 600;
+  color: var(--text-primary);
+  font-size: 1.05rem;
+}
+
+.symptom-details {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.symptom-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  background-color: var(--light-bg);
+  border-radius: 0.5rem;
+}
+
+.symptom-notes {
+  margin-top: 1rem;
+  padding: 1rem;
+  background-color: #fef3c7;
+  border-left: 4px solid var(--warning);
+  border-radius: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .symptom-tracker {
+    padding-bottom: 5rem;
+  }
+  
+  .symptom-tracker h1 {
+    font-size: 1.75rem;
+  }
+  
+  .symptom-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  
+  .symptom-form input,
+  .symptom-form select,
+  .symptom-form textarea {
+    min-height: 44px;
+    font-size: 16px;
+  }
+  
+  .btn-add-symptom {
+    min-height: 48px;
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .symptom-tracker h1 {
+    font-size: 1.5rem;
+  }
+  
+  .symptom-form input,
+  .symptom-form select,
+  .symptom-form textarea {
+    min-height: 48px;
+    padding: 1rem;
+  }
+  
+  .btn-add-symptom {
+    min-height: 50px;
+    padding: 1.125rem;
+    font-size: 1.05rem;
+  }
+}

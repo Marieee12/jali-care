@@ -1,0 +1,547 @@
+/* Medical Profile */
+.medical-profile {
+  animation: slideIn 0.3s ease;
+  padding-bottom: 6rem;
+}
+
+/* Mode Édition - Header */
+.edit-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.edit-header h1 {
+  font-size: 2rem;
+  color: var(--text-primary);
+  font-weight: 800;
+  margin: 0;
+}
+
+.btn-cancel-edit {
+  background: var(--bg-card);
+  color: var(--text-secondary);
+  border: 2px solid var(--border);
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-cancel-edit:hover {
+  border-color: var(--danger);
+  color: var(--danger);
+  transform: translateY(-2px);
+}
+
+/* Mode Affichage - Profile Header */
+.profile-header {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+  border-radius: var(--radius-xl);
+  padding: 2.5rem;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+.profile-header-content {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.profile-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: white;
+  text-transform: uppercase;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.profile-info h1 {
+  font-size: 2.25rem;
+  margin: 0 0 0.5rem 0;
+  font-weight: 800;
+  color: white;
+}
+
+.profile-subtitle {
+  font-size: 1.05rem;
+  opacity: 0.95;
+  margin: 0;
+  font-weight: 500;
+}
+
+.btn-edit-profile {
+  background: white;
+  color: var(--primary);
+  border: none;
+  padding: 0.875rem 1.75rem;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 700;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.btn-edit-profile:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Profile View Sections */
+.profile-view-section {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border-light);
+}
+
+.profile-view-section h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 1.5rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Info Grid */
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.info-item label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-light);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.info-item p {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.highlight-blood {
+  background: linear-gradient(135deg, rgba(255, 107, 107, 0.08) 0%, rgba(255, 107, 107, 0.12) 100%);
+  padding: 1.5rem;
+  border-radius: var(--radius-sm);
+  border: 2px solid rgba(255, 107, 107, 0.2);
+}
+
+.blood-type-large {
+  font-size: 2.5rem !important;
+  font-weight: 900 !important;
+  color: var(--danger) !important;
+}
+
+/* Diseases List */
+.diseases-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.25rem;
+}
+
+.disease-card {
+  background: var(--bg-light);
+  border-radius: var(--radius-sm);
+  padding: 1.5rem;
+  border-left: 4px solid var(--primary);
+}
+
+.disease-card h3 {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 1rem 0;
+}
+
+.disease-details p {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  margin: 0.5rem 0;
+  line-height: 1.6;
+}
+
+.disease-details strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+/* Tags List */
+.tags-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.tag {
+  padding: 0.625rem 1.25rem;
+  border-radius: var(--radius-lg);
+  font-size: 0.95rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.tag-danger {
+  background: linear-gradient(135deg, rgba(255, 107, 107, 0.12) 0%, rgba(255, 107, 107, 0.18) 100%);
+  color: #dc2626;
+  border: 1px solid rgba(255, 107, 107, 0.3);
+}
+
+.tag-primary {
+  background: linear-gradient(135deg, rgba(91, 127, 255, 0.12) 0%, rgba(91, 127, 255, 0.18) 100%);
+  color: var(--primary);
+  border: 1px solid rgba(91, 127, 255, 0.3);
+}
+
+/* Contacts Grid */
+.contacts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.25rem;
+}
+
+.contact-card-view {
+  background: var(--bg-light);
+  border-radius: var(--radius-sm);
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  border: 1px solid var(--border-light);
+  transition: all 0.3s ease;
+}
+
+.contact-card-view:hover {
+  box-shadow: var(--shadow);
+  transform: translateY(-2px);
+}
+
+.contact-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: white;
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+.contact-details {
+  flex: 1;
+}
+
+.contact-details h3 {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 0.25rem 0;
+}
+
+.contact-relation {
+  font-size: 0.875rem;
+  color: var(--text-light);
+  margin: 0 0 0.5rem 0;
+}
+
+.contact-phone {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--primary);
+  margin: 0;
+}
+
+/* Doctor Card View */
+.doctor-card-view {
+  background: var(--bg-light);
+  border-radius: var(--radius-sm);
+  padding: 1.75rem;
+  border-left: 4px solid var(--primary);
+}
+
+.doctor-info h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 0.5rem 0;
+}
+
+.doctor-specialty {
+  font-size: 0.95rem;
+  color: var(--text-light);
+  margin: 0 0 1rem 0;
+}
+
+.doctor-contact,
+.doctor-address {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  margin: 0.5rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Form Actions */
+.form-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.medical-profile h1 {
+  font-size: 2rem;
+  color: var(--text-primary);
+  margin-bottom: 2rem;
+  text-align: center;
+  font-weight: 800;
+}
+
+.contact-form-group {
+  margin-bottom: 1.5rem;
+  padding: 1.5rem;
+  background: var(--bg-light);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-light);
+}
+
+.contact-form-group:last-child {
+  border-bottom: none;
+}
+
+/* Form group with delete button */
+.form-group-with-delete {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.form-group-with-delete input {
+  flex: 1;
+}
+
+.btn-delete-inline {
+  background: var(--danger);
+  color: white;
+  border: none;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.btn-delete-inline:hover {
+  background: #dc2626;
+  transform: scale(1.1);
+}
+
+.btn-delete-contact {
+  margin-top: 1rem;
+  background: var(--danger);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.25rem;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btn-delete-contact:hover {
+  background: #dc2626;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+/* Responsive Mobile Design */
+@media (max-width: 768px) {
+  .medical-profile {
+    padding-bottom: 5rem;
+  }
+  
+  .edit-header h1,
+  .medical-profile h1 {
+    font-size: 1.75rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .profile-header {
+    flex-direction: column;
+    padding: 2rem 1.5rem;
+    text-align: center;
+  }
+  
+  .profile-header-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .profile-info h1 {
+    font-size: 1.75rem;
+  }
+  
+  .btn-edit-profile {
+    width: 100%;
+    margin-top: 1rem;
+  }
+  
+  .profile-view-section {
+    padding: 1.5rem;
+  }
+  
+  .info-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .contact-form-group {
+    padding: 1.25rem;
+    margin-bottom: 1.25rem;
+  }
+  
+  .form-group-with-delete {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .btn-delete-inline,
+  .btn-delete-contact {
+    width: 100%;
+    min-height: 44px;
+    justify-content: center;
+  }
+  
+  .diseases-list,
+  .contacts-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .form-actions {
+    flex-direction: column;
+  }
+  
+  .form-actions button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .medical-profile {
+    padding-bottom: 5rem;
+  }
+  
+  .edit-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  
+  .edit-header h1,
+  .medical-profile h1 {
+    font-size: 1.5rem;
+    margin-bottom: 1.25rem;
+  }
+  
+  .btn-cancel-edit {
+    width: 100%;
+  }
+  
+  .profile-header {
+    padding: 1.5rem 1.25rem;
+  }
+  
+  .profile-avatar {
+    width: 64px;
+    height: 64px;
+    font-size: 2rem;
+  }
+  
+  .profile-info h1 {
+    font-size: 1.5rem;
+  }
+  
+  .profile-subtitle {
+    font-size: 0.95rem;
+  }
+  
+  .profile-view-section {
+    padding: 1.25rem;
+  }
+  
+  .profile-view-section h2 {
+    font-size: 1.2rem;
+  }
+  
+  .blood-type-large {
+    font-size: 2rem !important;
+  }
+  
+  .contact-form-group {
+    padding: 1rem;
+    margin-bottom: 1rem;
+  }
+  
+  .btn-delete-inline,
+  .btn-delete-contact {
+    padding: 0.875rem 1.25rem;
+    min-height: 48px;
+    font-size: 1rem;
+  }
+  
+  .disease-card,
+  .contact-card-view,
+  .doctor-card-view {
+    padding: 1.25rem;
+  }
+  
+  .contact-avatar {
+    width: 48px;
+    height: 48px;
+    font-size: 1.5rem;
+  }
+}
